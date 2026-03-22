@@ -43,18 +43,14 @@ The API base path is `/api/people`.
 
 ## Screenshots
 
-### 1. Registration Page
-Below is the main form to register new people.
-![Registration Page](registration.png)
+### 1. Registration & Success
+![Registration](register.png)
+![Success Message](success_person_add.png)
 
 ### 2. People List Table
-The list of all registered people with action buttons.
-![People List](list.png)
+![People List](people_list.png)
 
-### 3. Edit Interaction
-The modal pop-up used for updating existing records.
-![Edit Modal](edit.png)
-
-### 4. Docker Terminal Output
-Successful build and startup logs in the terminal.
-![Docker Terminal](docker.png)
+### 3. CRUD Operations (Edit & Delete)
+![After Edit](people_list_after_edit.png)
+![Delete Confirmation](delete_confirmation_message.png)
+![After Delete](people_list_after_delete.png)
